@@ -1,1 +1,0 @@
-PROEFVERSIE: vier geanimeerde kerstscenes, nog ZONDER portretten. De openbare website blokkeert geautomatiseerd ophalen van de portretbestanden. Open index.html in een browser; klik Volledig scherm. Voor GitHub Pages: upload alle bestanden uit deze map en activeer Pages.
